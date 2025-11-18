@@ -1,0 +1,40 @@
+Viper
+
+# The viper is a modified version of the rover.
+# The viper infects enemies with it's poison and turns them green.
+# Once infected by the viper poison, enemies will
+
+start:
+ifenemy doinfect
+ifwall dodge
+ifsame randomturn
+hop
+hop
+go start
+
+randomturn:
+ifrandom turnright
+left
+hop
+hop
+go start
+
+doinfect:
+infect poison
+infect dodge
+go start
+
+poison:
+infect
+go poison
+
+dodge:
+hop
+left
+hop
+right
+hop
+hop
+go dodge
+
+
